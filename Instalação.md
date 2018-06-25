@@ -1,4 +1,4 @@
-Garanta que todos os [pré-requisitos](#pré-requisitos) foram completados
+Garanta que todos os [pré-requisitos](https://github.com/unb-cic-esw/data-viz/wiki/pré-requisitos) foram completados
 
 O primeiro passo para executar o código deste repositório consiste em clona-lo localmente.
 
