@@ -6,3 +6,8 @@ Para executar o linter:
 npm run lint
 ```
 É sempre bom usar um plugin no seu editor de texto para ter um feedback em tempo real do código que você escreve, evitando perder tempo reescrevendo muitos trechos de código. No caso do Visual Studio Code, o próprio ESLint oferece um plugin.
+
+<div>
+<br>
+<a href="https://eslint.org/"><img src="https://github.com/unb-cic-esw/data-viz/blob/master/public/imagens/logo-eslint.png" width=300></img></a>
+</div>
