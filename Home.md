@@ -10,7 +10,7 @@ O desenvolvimento do portal do Observatório das Eleições, foi idealizado com 
 |Camila Pontes|https://github.com/cftpontes|
 |Larissa Bianca Lima|https://github.com/larissa-tekuan|
 |Mikael Mello|https://github.com/mikaelmello|
-|Pedro Egler||https://github.com/pedrohpe|
+|Pedro Egler|https://github.com/pedrohpe|
 |Pedro Ivo|https://github.com/ivomachadon|
 |Rodrigo Guimarães|https://github.com/rodrigofegui|
 |Samuel Couto|https://github.com/SCouto97|
