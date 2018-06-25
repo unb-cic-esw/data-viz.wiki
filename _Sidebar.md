@@ -5,13 +5,12 @@
 
 # Desenvolvimento
 
-* ### [Ferramentas](https://github.com/unb-cic-esw/data-viz/wiki/Ferramentas)
-
-* ### [Testes](https://github.com/unb-cic-esw/data-viz/wiki/Testes)
-* ### [Guia de estilo](https://github.com/unb-cic-esw/data-viz/wiki/Guia-de-estilo)
-* ### [Hooks](https://github.com/unb-cic-esw/data-viz/wiki/Hooks)
-* ### [Documentação](https://github.com/unb-cic-esw/data-viz/wiki/Documentação)
-* ### [To-Do](https://github.com/unb-cic-esw/data-viz/wiki/To-Do)
+* ##### [Ferramentas](https://github.com/unb-cic-esw/data-viz/wiki/Ferramentas)
+* ##### [Testes](https://github.com/unb-cic-esw/data-viz/wiki/Testes)
+* ##### [Guia de estilo](https://github.com/unb-cic-esw/data-viz/wiki/Guia-de-estilo)
+* ##### [Hooks](https://github.com/unb-cic-esw/data-viz/wiki/Hooks)
+* ##### [Documentação](https://github.com/unb-cic-esw/data-viz/wiki/Documentação)
+* ##### [To-Do](https://github.com/unb-cic-esw/data-viz/wiki/To-Do)
 
 # Histórias
 * [Vizualização de gráficos](https://github.com/unb-cic-esw/data-viz/wiki/Visualiza%C3%A7%C3%A3o-de-gr%C3%A1ficos)
