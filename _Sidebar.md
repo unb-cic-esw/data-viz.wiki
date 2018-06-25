@@ -12,3 +12,7 @@
 * ### [Hooks](https://github.com/unb-cic-esw/data-viz/wiki/Hooks)
 * ### [Documentação](https://github.com/unb-cic-esw/data-viz/wiki/Documentação)
 * ### [To-Do](https://github.com/unb-cic-esw/data-viz/wiki/To-Do)
+
+# Histórias
+# Showcase
+# Issues
