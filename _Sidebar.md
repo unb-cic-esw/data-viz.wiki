@@ -5,7 +5,7 @@
 
 # Desenvolvimento
 
-* ### [Ferramentas](https://github.com/unb-cic-esw/data-viz/wiki/Desenvolvimento)
+* ### [Ferramentas](https://github.com/unb-cic-esw/data-viz/wiki/Ferramentas)
 
 * ### [Testes](https://github.com/unb-cic-esw/data-viz/wiki/Testes)
 * ### [Guia de estilo](https://github.com/unb-cic-esw/data-viz/wiki/Guia-de-estilo)
