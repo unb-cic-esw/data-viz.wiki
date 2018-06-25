@@ -5,9 +5,9 @@
 
 # Desenvolvimento
 
-## * [Ferramentas](https://github.com/unb-cic-esw/data-viz/wiki/Desenvolvimento)
+* ### [Ferramentas](https://github.com/unb-cic-esw/data-viz/wiki/Desenvolvimento)
 
-# Testes
-# Guia de Estilo
-# Documentação
-# To-Do
+* ### Testes
+* ### Guia de Estilo
+* ### Documentação
+* ### To-Do
