@@ -17,6 +17,7 @@
 * [Vizualização de gráficos](https://github.com/unb-cic-esw/data-viz/wiki/Visualiza%C3%A7%C3%A3o-de-gr%C3%A1ficos)
 * [Importação dos dados da planilha do Resocie](https://github.com/unb-cic-esw/data-viz/wiki/Importa%C3%A7%C3%A3o-dos-dados-da-planilha-do-Resocie)
 * [Navegação HATEOAS](https://github.com/unb-cic-esw/data-viz/wiki/Navega%C3%A7%C3%A3o-HateOAS)
+* [Comparação entre atores](https://github.com/unb-cic-esw/data-viz/wiki/Compara%C3%A7%C3%A3o-entre-atores)
 
 # Showcase
 # Issues
