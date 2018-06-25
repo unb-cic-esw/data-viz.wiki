@@ -5,5 +5,5 @@ npm test
 ```
 <div>
 <br>
-<a href="https://facebook.github.io/jest/"><img src="https://github.com/unb-cic-esw/data-viz/blob/master/public/imagens/logo-jest.png" width=300></img></a>
+<a href="https://facebook.github.io/jest/"><img src="https://github.com/unb-cic-esw/data-viz/blob/master/public/imagens/logo-jest.png" width=100></img></a>
 </div>
