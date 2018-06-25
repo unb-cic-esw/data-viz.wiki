@@ -1,5 +1,3 @@
-# Ferramentas
-
 Este projeto usa principalmente, mas não exclusivamente:
 
 * Javascript ES2017
