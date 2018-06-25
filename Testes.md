@@ -3,3 +3,7 @@ O projeto utiliza a biblioteca [Jest](https://facebook.github.io/jest/) para exe
 ```shell
 npm test
 ```
+<div>
+<br>
+<a href="https://facebook.github.io/jest/"><img src="https://github.com/unb-cic-esw/data-viz/blob/master/public/imagens/jest.png" width=300></img></a>
+</div>
