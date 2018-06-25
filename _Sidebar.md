@@ -9,8 +9,8 @@
 * ##### [Testes](https://github.com/unb-cic-esw/data-viz/wiki/Testes)
 * ##### [Guia de estilo](https://github.com/unb-cic-esw/data-viz/wiki/Guia-de-estilo)
 * ##### [Hooks](https://github.com/unb-cic-esw/data-viz/wiki/Hooks)
-* ##### [To-Do](https://github.com/unb-cic-esw/data-viz/wiki/Versionamento)
-* ##### [Versionamento](https://github.com/unb-cic-esw/data-viz/wiki/Documentação)
+* ##### [Versionamento](https://github.com/unb-cic-esw/data-viz/wiki/Versionamento)
+* ##### [Documentação](https://github.com/unb-cic-esw/data-viz/wiki/Documentação)
 * ##### [To-Do](https://github.com/unb-cic-esw/data-viz/wiki/To-Do)
 
 # Histórias
