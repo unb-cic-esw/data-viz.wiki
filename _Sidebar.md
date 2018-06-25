@@ -14,5 +14,6 @@
 * ### [To-Do](https://github.com/unb-cic-esw/data-viz/wiki/To-Do)
 
 # Histórias
+* [Vizualização de gráficos](https://github.com/unb-cic-esw/data-viz/wiki/Visualiza%C3%A7%C3%A3o-de-gr%C3%A1ficos)
 # Showcase
 # Issues
