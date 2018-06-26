@@ -17,7 +17,7 @@ A implementação do Kanban tornou o gerenciamento do projeto mais eficiente, po
 Os showcases para os clientes ao fim de cada iteração tornou possível a entrega de maior valor, e correção de histórias e requisitos que foram interpretados de forma errada antes do fim do projeto.
 <div align="center">
 <br>
-<img src="https://github.com/unb-cic-esw/data-viz/blob/master/showcases/20180419_083914.jpg" width=500></img>
+<img src="https://github.com/unb-cic-esw/data-viz/blob/master/showcases/20180419_083914.jpg" width=600></img>
 </div>
 
 Também adotamos a técnica de pair programming, sempre que possível, a fim de tornar o processo de implementação deste projeto a mais produtiva possível.
