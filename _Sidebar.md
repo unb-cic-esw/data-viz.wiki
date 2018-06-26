@@ -29,3 +29,4 @@
 * [Apresentação Externa](https://github.com/unb-cic-esw/data-viz/blob/master/showcases/Apresenta%C3%A7%C3%A3o_Externa.pdf)
 
 # Dividas técnicas e bugs
+* [Issues](https://github.com/unb-cic-esw/data-viz/issues)
