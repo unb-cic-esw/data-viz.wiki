@@ -4,7 +4,6 @@
 * [Instalação](https://github.com/unb-cic-esw/data-viz/wiki/Instala%C3%A7%C3%A3o)
 
 # Desenvolvimento
-
 * [Ferramentas](https://github.com/unb-cic-esw/data-viz/wiki/Ferramentas)
 * [Testes](https://github.com/unb-cic-esw/data-viz/wiki/Testes)
 * [Guia de estilo](https://github.com/unb-cic-esw/data-viz/wiki/Guia-de-estilo)
@@ -12,6 +11,7 @@
 * [Versionamento](https://github.com/unb-cic-esw/data-viz/wiki/Versionamento)
 * [Documentação](https://github.com/unb-cic-esw/data-viz/wiki/Documentação)
 * [To-Do](https://github.com/unb-cic-esw/data-viz/wiki/To-Do)
+* [Práticas Agéis](https://github.com/unb-cic-esw/data-viz/wiki/Práticas-agéis)
 
 # Histórias
 * [Vizualização de gráficos](https://github.com/unb-cic-esw/data-viz/wiki/Visualiza%C3%A7%C3%A3o-de-gr%C3%A1ficos)
