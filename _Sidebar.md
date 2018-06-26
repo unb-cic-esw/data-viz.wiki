@@ -25,6 +25,7 @@
 * [Showcase 1](https://github.com/unb-cic-esw/data-viz/blob/master/showcases/ShowCase_1.pdf)
 * [Showcase 2](https://github.com/unb-cic-esw/data-viz/blob/master/showcases/ShowCase_2.pdf)
 * [Showcase 3](https://github.com/unb-cic-esw/data-viz/blob/master/showcases/ShowCase_3.pdf)
+* [Showcase 4](https://github.com/unb-cic-esw/data-viz/blob/master/showcases/ShowCase_4.pdf)
 * [Apresentação Interna](https://github.com/unb-cic-esw/data-viz/blob/master/showcases/Apresenta%C3%A7%C3%A3o-Interna.pdf)
 * [Apresentação Externa](https://github.com/unb-cic-esw/data-viz/blob/master/showcases/Apresenta%C3%A7%C3%A3o_Externa.pdf)
 
