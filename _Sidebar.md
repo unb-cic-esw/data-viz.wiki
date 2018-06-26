@@ -18,6 +18,8 @@
 * [Importação dos dados da planilha do Resocie](https://github.com/unb-cic-esw/data-viz/wiki/Importa%C3%A7%C3%A3o-dos-dados-da-planilha-do-Resocie)
 * [Navegação HATEOAS](https://github.com/unb-cic-esw/data-viz/wiki/Navega%C3%A7%C3%A3o-HateOAS)
 * [Comparação entre atores](https://github.com/unb-cic-esw/data-viz/wiki/Compara%C3%A7%C3%A3o-entre-atores)
+* [Implementação do portal](https://github.com/unb-cic-esw/data-viz/wiki/Implementa%C3%A7%C3%A3o-do-portal)
+* [Refatorar código](https://github.com/unb-cic-esw/data-viz/wiki/Refatorar-c%C3%B3digo)
 
 # Showcase
 # Issues
