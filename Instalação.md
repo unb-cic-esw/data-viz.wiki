@@ -15,27 +15,18 @@ npm install
 
 Entre na página de credencials no painel da Google API e baixe a credencial de sua escolha, salve-a na pasta `config` como `credentials.json`.
 
-Renomeie o arquivo de configurações `.env.example` para `.env`, executando `mv .env.example .env`, abra-o e altere os dados preenchendo com as configurações de sua máquina.
+Crie um arquivo de configurações chamado `.env`, abra-o e insira os dados preenchendo com as configurações de sua máquina de acordo com o seguinte modelo:
 
 ```
-# Ambiente de desenvolvimento
-# Aconselhado: development
 NODE_ENV=<env>
-
-# Porta do servidor
-# Aconselhado: port={0, 65536}
-PORT=port
-
-# Host do servidor de MongoDB
-# 'data-viz' é o nome do banco de dados
-MONGO_HOST=mongodb://localhost/data-viz
-
-# Porta aberta pelo servidor Mongo
-# Default pelo MongoDB: 27017
-# Verificar a porta utilizada
-MONGO_PORT=portMDB
-
+PORT=<port>
+MONGO_HOST=<host>
+MONGO_PORT=<mongoPort>
 ```
+Onde cada variável significa:
+- `<env> : Ambiente de execução, `development` para desenvolvimento ou `production` para produção.
+- `<port>`: Porta onde o servidor vai ser acessado
+- `<host>`: Endereço para acessar o banco de dados MongoDB, se for localhost use `mongodb://localhost/data-viz`
 
 Após a instalação das dependências, a escrita do arquivo de credenciais e o de configurações execute o projeto com:
 
